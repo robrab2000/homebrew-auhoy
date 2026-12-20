@@ -1,8 +1,8 @@
 cask "auhoy" do
-  version "1.0.0"
-  sha256 "908925a554d03e7ee4ac62d64ab26898ce3421862e9efb44d19091f79ff82753"
+  version "1.0.0,2"
+  sha256 "c604ef4e8c982b6a64f7d9ebfc4098f26df4ef894bdf8b1194b5e3dd3436ee63"
 
-  url "https://github.com/robrab2000/auhoy/releases/download/v#{version}/AUhoy-#{version}-macOS-arm64.zip"
+  url "https://github.com/robrab2000/auhoy/releases/download/v#{version.csv.first}/AUhoy-#{version.csv.first}-#{version.csv.second}-macOS-arm64.zip"
   name "AUhoy"
   desc "System-wide Audio Unit host for the menu bar"
   homepage "https://github.com/robrab2000/auhoy"
